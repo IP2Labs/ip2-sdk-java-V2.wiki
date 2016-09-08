@@ -9,7 +9,7 @@ To execute a commerce request, do the following.
 ``gateWay.getPaymentMethods(offset, count);``
 
 ###Prepare and add commerce parameters
-``PaymentMethodReference paymentRef = new PaymentRef();
+  PaymentMethodReference paymentRef = new PaymentRef();
   ProductReference productRef = new ProductRef();
   RequestParams requestPar = new RequestPar();
   RequestReference requestRef = new RequestRef();
@@ -22,7 +22,7 @@ To execute a commerce request, do the following.
   requestPar.setCurrencyCode("UGX");
   requestPar.setCountryCode("256");
   requestPar.setMemo("Airtime buy");
-  requestPar.setChannelId("USSD"); ``
+  requestPar.setChannelId("USSD"); 
 
 //set payment reference
   HashMap<String, String> payMap = new HashMap<String, String>();
@@ -34,7 +34,7 @@ To execute a commerce request, do the following.
 //set product reference
   HashMap<String, String> prodMap = new HashMap<String, String>();
   prodMap.put("PhoneNumber", "256784703425");
-  prodMap.put("VoucherId", "8488399493");*/
+  prodMap.put("VoucherId", "8488399493");
   prodMap.put("MSISDN", "256778392429");
   prodMap.put("BundleCode", "DATA10");
   prodMap.put("Amount", "500"); 
@@ -56,9 +56,9 @@ To execute a commerce request, do the following.
 ###Set response listener
   gateWay.setResponseListener(new ResponseHandler() {
 			
-			@Override
-			public void callback(Response response) {
+        @Override
+        public void callback(Response response) {
 				
-				//if response.getStatusCode() == 0; =>Ok
+	//if response.getStatusCode() == 0; =>Ok
 			}
-		});
+        });
