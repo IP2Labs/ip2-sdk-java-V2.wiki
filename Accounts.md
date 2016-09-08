@@ -1,14 +1,14 @@
-### Create IP2Gateway
+#### Create IP2Gateway
 IP2Gateway gateway = new IP2Gateway(Environment.SANDBOX, userKey, password, accountId, subscriptionId);
 
-### Get credit transaction details
+#### Get credit transaction details
         // get particular transaction detail
         gateway.getCreditTransaction(transactionId);
 
         // get transaction details
 	gateway.getCreditTransactionsByDate(earlerDate, laterDate, offset, count);
 
-### Get debit transaction details
+#### Get debit transaction details
 
         // get particular transaction detail
         gateway.getDebitTransaction(transactionId);
@@ -16,11 +16,11 @@ IP2Gateway gateway = new IP2Gateway(Environment.SANDBOX, userKey, password, acco
         // get transaction details
 	gateway.getDebitTransactionsByDate(earlerDate, laterDate, offset, count);
 
-### Get account details
+#### Get account details
 
        gateWay.getAccount();
 
-### Set response listener
+#### Set response listener
     gateWay.setResponseListener(new ResponseHandler() {
 			
 		@Override
