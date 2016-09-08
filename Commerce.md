@@ -1,14 +1,14 @@
 To execute a commerce request, do the following.
-###Create IP2Gateway
+####Create IP2Gateway
 ``IP2Gateway gateway = new IP2Gateway(Environment.SANDBOX, userkey, password, subscriptionId, accountId);``
 
-###Get products
+####Get products
 ``gateway.getProducts(offset, count);``
 
-###Get payment methods
+####Get payment methods
 ``gateWay.getPaymentMethods(offset, count);``
 
-###Prepare and add commerce parameters
+####Prepare and add commerce parameters
     `PaymentMethodReference paymentRef = new PaymentRef();
         ChannelReference channelRef = new ChannelRef();
         ProductReference productRef = new ProductRef();
@@ -45,7 +45,7 @@ To execute a commerce request, do the following.
         
         productRef.setProductReference(prodMap);`
 
-###Create Transaction request
+####Create Transaction request
 
     `TransactionRequest request = new TransactionRequest();
         request.setChannelReference(channelRef);
@@ -55,10 +55,10 @@ To execute a commerce request, do the following.
         request.setRequestParams(requestPar);
         request.setRequestReference(requestRef);`
 
-###Execute the request
+####Execute the request
  ` gateWay.requestDebit(request);`
 
-###Set response listener
+####Set response listener
        `gateWay.setResponseListener(new ResponseHandler() {
 			
 		@Override
