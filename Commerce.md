@@ -9,10 +9,12 @@ To execute a commerce request, do the following.
 ``gateWay.getPaymentMethods(offset, count);``
 
 ###Prepare and add commerce parameters
-  `PaymentMethodReference paymentRef = new PaymentRef();`
-  `ProductReference productRef = new ProductRef();`
-  `RequestParams requestPar = new RequestPar();`
-  `RequestReference requestRef = new RequestRef();`
+    PaymentMethodReference paymentRef = new PaymentRef();
+        ChannelReference channelRef = new ChannelRef();
+        ProductReference productRef = new ProductRef();
+        MetaDataReference metaDataRef = new MetaDataRef();
+        RequestParams requestPar = new RequestPar();
+        RequestReference requestRef = new RequestRef();
 
 //set request parameters
   `requestPar.setBatchId(IP2GatewayUtils.generateUUID());`
