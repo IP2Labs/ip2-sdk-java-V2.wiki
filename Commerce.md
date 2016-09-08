@@ -47,7 +47,7 @@ To execute a commerce request, do the following.
 
 ###Create Transaction request
 
- ` TransactionRequest request = new TransactionRequest();
+    `TransactionRequest request = new TransactionRequest();
         request.setChannelReference(channelRef);
         request.setPaymentMethodRefrence(paymentRef);
         request.setProductReference(productRef);
@@ -59,11 +59,11 @@ To execute a commerce request, do the following.
  ` gateWay.requestDebit(request);`
 
 ###Set response listener
-  `gateWay.setResponseListener(new ResponseHandler() {
+       `gateWay.setResponseListener(new ResponseHandler() {
 			
-			@Override
-			public void callback(Response response) {
+		@Override
+		public void callback(Response response) {
 				
-				//if response.getStatusCode() == 0 =>Ok
-			}
+			//if response.getStatusCode() == 0 =>Ok
+		}
 		});`
