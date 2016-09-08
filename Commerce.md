@@ -14,6 +14,7 @@ To execute a commerce request, do the following.
   `RequestParams requestPar = new RequestPar();`
   `RequestReference requestRef = new RequestRef();`
 
+//set request parameters
   `requestPar.setBatchId(IP2GatewayUtils.generateUUID());`
   `requestPar.setRequestId(IP2GatewayUtils.generateUUID());`
   `requestPar.setPaymentMethodId("IP2WALLETUG");`
@@ -31,7 +32,7 @@ To execute a commerce request, do the following.
 
   `paymentRef.setPaymentReference(payMap);`
 
-`//set product reference`
+//set product reference
   `HashMap<String, String> prodMap = new HashMap<String, String>();`
   `prodMap.put("PhoneNumber", "256784703425");`
   `prodMap.put("VoucherId", "8488399493");`
@@ -42,13 +43,13 @@ To execute a commerce request, do the following.
 
 ###Create Transaction request
 
-  TransactionRequest request = new TransactionRequest();
+  `TransactionRequest request = new TransactionRequest();
   request.setChannelReference(channelRef);
   request.setPaymentMethodRefrence(paymentRef);
   request.setProductReference(productRef);
   request.setMetaDataReference(metaDataRef);
   request.setRequestParams(requestPar);
-  request.setRequestReference(requestRef);
+  request.setRequestReference(requestRef);`
 
 ###Execute the request
  ` gateWay.requestDebit(request);`
