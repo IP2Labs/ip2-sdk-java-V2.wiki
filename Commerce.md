@@ -9,36 +9,36 @@ To execute a commerce request, do the following.
 ``gateWay.getPaymentMethods(offset, count);``
 
 ###Prepare and add commerce parameters
-  PaymentMethodReference paymentRef = new PaymentRef();
-  ProductReference productRef = new ProductRef();
-  RequestParams requestPar = new RequestPar();
-  RequestReference requestRef = new RequestRef();
+  `PaymentMethodReference paymentRef = new PaymentRef();`
+  `ProductReference productRef = new ProductRef();`
+  `RequestParams requestPar = new RequestPar();`
+  `RequestReference requestRef = new RequestRef();`
 
-  requestPar.setBatchId(IP2GatewayUtils.generateUUID());
-  requestPar.setRequestId(IP2GatewayUtils.generateUUID());
-  requestPar.setPaymentMethodId("IP2WALLETUG");
-  requestPar.setProductId("AIRTELBUNDLESUG");
-  requestPar.setAmount("500");
-  requestPar.setCurrencyCode("UGX");
-  requestPar.setCountryCode("256");
-  requestPar.setMemo("Airtime buy");
-  requestPar.setChannelId("USSD"); 
+  `requestPar.setBatchId(IP2GatewayUtils.generateUUID());`
+  `requestPar.setRequestId(IP2GatewayUtils.generateUUID());`
+  `requestPar.setPaymentMethodId("IP2WALLETUG");`
+  `requestPar.setProductId("AIRTELBUNDLESUG");`
+  `requestPar.setAmount("500");`
+  `requestPar.setCurrencyCode("UGX");`
+  `requestPar.setCountryCode("256");`
+  `requestPar.setMemo("Airtime buy");`
+  `requestPar.setChannelId("USSD"); `
 
-//set payment reference
-  HashMap<String, String> payMap = new HashMap<String, String>();
-  payMap.put("SrcMsisdn", "256706829949");
-  payMap.put("DstMsisdn", "256706493907");
+`//set payment reference`
+  `HashMap<String, String> payMap = new HashMap<String, String>();`
+  `payMap.put("SrcMsisdn", "256706829949");`
+  `payMap.put("DstMsisdn", "256706493907");`
 
-  paymentRef.setPaymentReference(payMap);
+  `paymentRef.setPaymentReference(payMap);`
 
-//set product reference
-  HashMap<String, String> prodMap = new HashMap<String, String>();
-  prodMap.put("PhoneNumber", "256784703425");
-  prodMap.put("VoucherId", "8488399493");
-  prodMap.put("MSISDN", "256778392429");
-  prodMap.put("BundleCode", "DATA10");
-  prodMap.put("Amount", "500"); 
-  productRef.setProductReference(prodMap);
+`//set product reference`
+  `HashMap<String, String> prodMap = new HashMap<String, String>();`
+  `prodMap.put("PhoneNumber", "256784703425");`
+  `prodMap.put("VoucherId", "8488399493");`
+  `prodMap.put("MSISDN", "256778392429");`
+  `prodMap.put("BundleCode", "DATA10");`
+  `prodMap.put("Amount", "500"); `
+  `productRef.setProductReference(prodMap);`
 
 ###Create Transaction request
 
@@ -51,14 +51,14 @@ To execute a commerce request, do the following.
   request.setRequestReference(requestRef);
 
 ###Execute the request
-  gateWay.requestDebit(request);
+ ` gateWay.requestDebit(request);`
 
 ###Set response listener
-  gateWay.setResponseListener(new ResponseHandler() {
+  `gateWay.setResponseListener(new ResponseHandler() {`
 			
-        @Override
-        public void callback(Response response) {
+        `@Override`
+        `public void callback(Response response) {`
 				
-	//if response.getStatusCode() == 0; =>Ok
-			}
-        });
+	`//if response.getStatusCode() == 0; =>Ok`
+			`}`
+        `});`
