@@ -51,6 +51,7 @@ To execute a payment transaction , do the following
               paymentRef.setPaymentReference(paymentMap);
             
 ####Create the payment request 
+
         TransactionRequest request = new TransactionRequest();
         request.setChannelReference(channelRef);
         request.setPaymentMethodRefrence(paymentRef);
@@ -58,6 +59,7 @@ To execute a payment transaction , do the following
         request.setMetaDataReference(metaDataRef);
         request.setRequestParams(requestPar);
         request.setRequestReference(requestRef);
+
 ####Execute the request 
 Use request payment function to ask a user to pay you 
 
