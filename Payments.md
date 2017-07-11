@@ -17,12 +17,12 @@ To execute a payment transaction , do the following
 ####Add payment parameters 
     //Payment  Params 
 
-              `PaymentMethodReference paymentRef = new PaymentRef();`
-              `ChannelReference channelRef = new ChannelRef();`
-              `ProductReference productRef = new ProductRef();`
-              `MetaDataReference metaDataRef = new MetaDataRef();`
-              `RequestParams requestPar = new RequestPar();`
-              `RequestReference requestRef = new RequestRef();`
+              `PaymentMethodReference paymentRef = new PaymentRef();
+              ChannelReference channelRef = new ChannelRef();
+              ProductReference productRef = new ProductRef();
+              MetaDataReference metaDataRef = new MetaDataRef();
+              RequestParams requestPar = new RequestPar();
+              RequestReference requestRef = new RequestRef();`
 
               requestPar.setBatchId(IP2GatewayUtils.generateUUID());
               requestPar.setRequestId(IP2GatewayUtils.generateUUID());
