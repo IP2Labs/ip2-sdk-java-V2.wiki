@@ -5,7 +5,7 @@ Payments have the following functionality
 
 To execute a payment transaction , do the following 
 ####Create gateway 
-    IP2Gateway gateway = new IP2Gateway( Environment environment, String userKey, String pass, String accountId, String subscriptionId)
+   ` IP2Gateway gateway = new IP2Gateway( Environment environment, String userKey, String pass, String accountId, String subscriptionId)`
 
 #####Add Timeout to your request
     gateway.setReadTimeout(int readTimeout, TimeUnit timeUnit);
