@@ -63,7 +63,19 @@ To execute a payment transaction , do the following
 ####Execute the request 
 Use request payment function to ask a user to pay you 
 
-    //gateWay.requestCredit(request);
+    //try {
+			gateway.requestCredit(request, new ResponseHandler() {
+				
+				@Override
+				public void callback(Response response) {
+					int responseCode = response.getResponseCode();
+                                        00- Success
+				}
+			});
+		} catch (IP2GatewayException e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		}
 
 Use deposit function to add money to your users account  
 
