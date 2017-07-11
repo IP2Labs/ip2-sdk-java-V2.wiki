@@ -5,19 +5,24 @@ Payments have the following functionality
 
 To execute a payment transaction , do the following 
 ####Create gateway 
+
+
    ` IP2Gateway gateway = new IP2Gateway( Environment environment, String userKey, String pass, String accountId, String subscriptionId)`
 
 #####Add Timeout to your request
-    gateway.setReadTimeout(int readTimeout, TimeUnit timeUnit);
-    gateway.setConnectTimeout(int connectTimeout, TimeUnit timeUnit);
+
+  `  gateway.setReadTimeout(int readTimeout, TimeUnit timeUnit);`
+    `gateway.setConnectTimeout(int connectTimeout, TimeUnit timeUnit);`
+
 ####Add payment parameters 
     //Payment  Params 
-              PaymentMethodReference paymentRef = new PaymentRef();
-              ChannelReference channelRef = new ChannelRef();
-              ProductReference productRef = new ProductRef();
-              MetaDataReference metaDataRef = new MetaDataRef();
-              RequestParams requestPar = new RequestPar();
-              RequestReference requestRef = new RequestRef();
+
+              `PaymentMethodReference paymentRef = new PaymentRef();`
+              `ChannelReference channelRef = new ChannelRef();`
+              `ProductReference productRef = new ProductRef();`
+              `MetaDataReference metaDataRef = new MetaDataRef();`
+              `RequestParams requestPar = new RequestPar();`
+              `RequestReference requestRef = new RequestRef();`
 
               requestPar.setBatchId(IP2GatewayUtils.generateUUID());
               requestPar.setRequestId(IP2GatewayUtils.generateUUID());
