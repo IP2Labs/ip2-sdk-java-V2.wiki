@@ -26,7 +26,9 @@ To execute a payment transaction , do the following
 
               requestPar.setBatchId(IP2GatewayUtils.generateUUID());
               requestPar.setRequestId(IP2GatewayUtils.generateUUID());
-              requestPar.setPaymentMethodId("IP2WALLETUG");
+
+              //the payment method Id
+              requestPar.setPaymentMethodId("");
               requestPar.setProductId("");
               requestPar.setAmount("500");
               requestPar.setCurrencyCode("UGX");
@@ -41,12 +43,12 @@ To execute a payment transaction , do the following
         
               channelRef.setChannelReference(chanMap);
         
-              HashMap<String, String> payMap = new HashMap<String, String>();
+              HashMap<String, String> paymentMap = new HashMap<String, String>();
               payMap.put("SrcMsisdn", "256706829949");
               payMap.put("DstMsisdn", "256706493907");
         
         
-              paymentRef.setPaymentReference(payMap);
+              paymentRef.setPaymentReference(paymentMap);
             
 ####Create the payment request 
         TransactionRequest request = new TransactionRequest();
