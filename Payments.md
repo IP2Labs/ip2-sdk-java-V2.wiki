@@ -52,13 +52,13 @@ To execute a payment transaction , do the following
             
 ####Create the payment request 
 
-        TransactionRequest request = new TransactionRequest();
-        request.setChannelReference(channelRef);
-        request.setPaymentMethodRefrence(paymentRef);
-        request.setProductReference(productRef);
-        request.setMetaDataReference(metaDataRef);
-        request.setRequestParams(requestPar);
-        request.setRequestReference(requestRef);
+        `TransactionRequest request = new TransactionRequest();`
+        `request.setChannelReference(channelRef);`
+        `request.setPaymentMethodRefrence(paymentRef);`
+        `request.setProductReference(productRef);`
+        `request.setMetaDataReference(metaDataRef);`
+        `request.setRequestParams(requestPar);`
+        `request.setRequestReference(requestRef);`
 
 ####Execute the request 
 Use request payment function to ask a user to pay you 
